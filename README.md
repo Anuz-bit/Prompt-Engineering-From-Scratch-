@@ -131,10 +131,6 @@ Prompt-Engineering-From-Scratch/
 │
 ├── 11_Prompt_Library.md
 ├── 12_Cheat_Sheets.md
-├── 13_Practice_and_Challenges.md
-├── 14_Interview_Questions.md
-├── 15_Projects.md
-├── 16_Resources.md
 │
 ├── assets
 │   ├── banner.svg
@@ -155,7 +151,6 @@ Prompt-Engineering-From-Scratch/
 - ✅ Developer-focused best practices
 - ✅ Prompt optimization strategies
 - ✅ Interview preparation
-- ✅ Hands-on projects
 
 ---
 
@@ -175,10 +170,6 @@ Prompt-Engineering-From-Scratch/
 | AI Agent Prompting | ✅ |
 | Prompt Library | ✅ |
 | Cheat Sheets | ✅ |
-| Practice Challenges | ✅ |
-| Interview Questions | ✅ |
-| Projects | ✅ |
-| Resources | ✅ |
 
 ---
 
